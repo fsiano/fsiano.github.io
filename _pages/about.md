@@ -21,12 +21,7 @@ latest_posts:
 
 Welcome to my web page! I am an Assistant Professor of Accounting at **<span class="accent">The University of Texas at Dallas</span>**.
 
-I specialize in financial archival research, focusing on the decision-relevance of corporate disclosures and what they reveal about firm risk. My work leverages <span class="accent">big data</span> and <span class="accent">artificial intelligence</span> techniques, such as large language models (LLMs), to examine key questions, including:
-
-- Identifying <span class="accent">which information</span> is most useful to investors
-- Examining <span class="accent">in which economic contexts</span> and <span class="accent">for which decisions</span> it matters
-- Determining <span class="accent">to what extent</span> accounting disclosures matter
-{: style="padding-left: 15px; margin-left: 15px;"}
+I specialize in financial archival research, focusing on the decision-relevance of corporate disclosures in capital markets, with a special emphasis on firm risk. From a methodological standpoint, my work leverages <span class="accent">textual analysis</span>, <span class="accent">big data</span>, and <span class="accent">artificial intelligence</span> techniques to provide novel insights about key economic questions.
 
 My research has been published in _The Accounting Review_, _Management Science_, the _Journal of International Business Studies_, and _Accounting Horizons_. I serve on the Editorial Board of _Contemporary Accounting Research_ and review for journals including the _Journal of Accounting Research_, _The Accounting Review_, the _Review of Accounting Studies_, and the _Review of Financial Studies_.
 
