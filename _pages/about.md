@@ -21,10 +21,12 @@ latest_posts:
 
 Welcome to my web page! I am an Assistant Professor of Accounting at **<span class="accent">The University of Texas at Dallas</span>**.
 
-I specialize in financial archival research, focusing on the decision-relevance of corporate disclosures in capital markets, with a special emphasis on firm risk. From a methodological standpoint, my work leverages <span class="accent">textual analysis</span>, <span class="accent">big data</span>, and <span class="accent">artificial intelligence</span> techniques to provide novel insights about key economic questions.
+I specialize in financial archival research, focusing on the <span class="accent">decision-relevance of corporate disclosures in capital markets</span>, with a special emphasis on firm risk.
+
+My work leverages <span class="accent">textual analysis</span>, <span class="accent">big data</span>, and <span class="accent">artificial intelligence</span> techniques to provide novel insights about key economic questions.
 
 My research has been published in _The Accounting Review_, _Management Science_, the _Journal of International Business Studies_, and _Accounting Horizons_. I serve on the Editorial Board of _Contemporary Accounting Research_ and review for journals including the _Journal of Accounting Research_, _The Accounting Review_, the _Review of Accounting Studies_, and the _Review of Financial Studies_.
 
-In 2022, I received my PhD in Accounting from Boston University. I also studied economics, finance, and accounting at the London School of Economics and Bocconi University. Before joining academia, I spent four years in the financial sector as an investment and consulting professional.
+In 2022, I received my PhD in Accounting from Boston University. I studied economics, finance, and accounting at the London School of Economics and Bocconi University. Before joining academia, I spent four years in the financial sector as an investment and consulting professional.
 
 <u>Tags</u>: **<span class="accent">Capital Markets</span>**, **<span class="accent">Disclosure</span>**, **<span class="accent">Textual Analysis</span>**, **<span class="accent">Big Data/AI</span>**
