@@ -19,9 +19,12 @@ site and publishes the result to the `gh-pages` branch. GitHub Pages serves that
 | Talks, conferences, teaching, service | `_pages/talks.md`, `_pages/conferences.md`, `_pages/teaching.md`, `_pages/service.md` |
 | Email, Google Scholar and SSRN links | `_data/socials.yml`                    |
 | Profile photo and site icon          | `assets/img/prof_pic.jpg`, `assets/img/favicon.png` |
+| Colours and other site-specific styles | `_sass/_site.scss`                   |
 
 To add a paper, add an entry to `_bibliography/papers.bib`; the comments at the top of that file list the optional
 fields (abstract, DOI, PDF, code) that add buttons to an entry.
+
+To highlight words in a page with the site's blue, wrap them in `<span class="accent">…</span>`.
 
 ## Credits
 

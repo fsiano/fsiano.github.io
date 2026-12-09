@@ -1,0 +1,25 @@
+// Styles specific to this site. This file is loaded after all the theme's own styles
+// (see the last line of assets/css/main.scss), so what is set here takes precedence.
+
+// -----------------------------------------------------------------------------
+// Accent colour
+// -----------------------------------------------------------------------------
+// Light mode uses the blue of the previous version of the site (#0076df) in place of
+// the theme's default purple: active menu item, links, publication labels, hover.
+// Dark mode keeps the theme's own cyan (#2698ba), which the previous site also defined.
+:root {
+  --global-theme-color: #0076df;
+  --global-hover-color: #0076df;
+  --global-code-bg-color: rgba(0, 118, 223, 0.05);
+}
+
+// Highlighted words in the page text, written as <span class="accent">…</span>.
+// In light mode they keep the blue they had on the previous site (#3368ff); in dark
+// mode they follow the accent colour, which reads better on a dark background.
+.accent {
+  color: #3368ff;
+}
+
+html[data-theme="dark"] .accent {
+  color: var(--global-theme-color);
+}

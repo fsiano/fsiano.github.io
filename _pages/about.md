@@ -19,16 +19,16 @@ latest_posts:
   enabled: false # no blog
 ---
 
-Welcome to my web page! I am an Assistant Professor of Accounting at **<span style="color: var(--global-theme-color)">The University of Texas at Dallas</span>**.
+Welcome to my web page! I am an Assistant Professor of Accounting at **<span class="accent">The University of Texas at Dallas</span>**.
 
-I specialize in financial archival research, focusing on the decision-relevance of corporate disclosures. My work leverages <span style="color: var(--global-theme-color)">big data</span> and <span style="color: var(--global-theme-color)">artificial intelligence</span> techniques to examine key questions, including:
+I specialize in financial archival research, focusing on the decision-relevance of corporate disclosures. My work leverages <span class="accent">big data</span> and <span class="accent">artificial intelligence</span> techniques to examine key questions, including:
 
-- Identifying <span style="color: var(--global-theme-color)">which information</span> is most useful to investors
-- Examining <span style="color: var(--global-theme-color)">in which economic contexts</span> and <span style="color: var(--global-theme-color)">for which decisions</span>
-- Determining <span style="color: var(--global-theme-color)">to what extent</span> accounting disclosures matter
+- Identifying <span class="accent">which information</span> is most useful to investors
+- Examining <span class="accent">in which economic contexts</span> and <span class="accent">for which decisions</span>
+- Determining <span class="accent">to what extent</span> accounting disclosures matter
 
 In 2022, I received my PhD in Accounting from Boston University. I also studied economics, finance, and accounting at the London School of Economics and Bocconi University.
 
 Before joining Academia, I spent four years in the financial sector as an investment and consulting professional.
 
-<u>Tags</u>: **<span style="color: var(--global-theme-color)">Capital Markets</span>**, **<span style="color: var(--global-theme-color)">Disclosure</span>**, **<span style="color: var(--global-theme-color)">Textual Analysis</span>**, **<span style="color: var(--global-theme-color)">Big Data/AI</span>**
+<u>Tags</u>: **<span class="accent">Capital Markets</span>**, **<span class="accent">Disclosure</span>**, **<span class="accent">Textual Analysis</span>**, **<span class="accent">Big Data/AI</span>**

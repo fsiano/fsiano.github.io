@@ -6,7 +6,7 @@ nav: true
 nav_order: 4
 ---
 
-I have taught and I am particularly interested in teaching **<span style="color: var(--global-theme-color)">business analytics</span>** and **<span style="color: var(--global-theme-color)">financial accounting</span>** courses.
+I have taught and I am particularly interested in teaching **<span class="accent">business analytics</span>** and **<span class="accent">financial accounting</span>** courses.
 
 #### The University of Texas at Dallas
 

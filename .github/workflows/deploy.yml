@@ -11,6 +11,7 @@ on:
       - "**.html"
       - "**.js"
       - "**.liquid"
+      - "**.scss" # site-specific styles in _sass/
       - "**/*.md"
       - "**.yml"
       - "Gemfile"
@@ -38,6 +39,7 @@ on:
       - "**.html"
       - "**.js"
       - "**.liquid"
+      - "**.scss" # site-specific styles in _sass/
       - "**/*.md"
       - "**.yml"
       - "Gemfile"
