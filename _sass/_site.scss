@@ -30,6 +30,8 @@ html[data-theme="dark"] .accent {
 // The blue label of each paper ("publication", "working paper") is as wide as its text,
 // as on the previous site. The theme would stretch it across its whole column, which on
 // a phone becomes a bar as wide as the screen above every paper.
+// (max-width is used because the theme sets the width with !important inside a CSS layer,
+// which a rule written here cannot override.)
 .publications ol.bibliography li .abbr abbr.badge {
-  width: auto !important;
+  max-width: max-content;
 }
