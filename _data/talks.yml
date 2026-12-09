@@ -7,6 +7,13 @@
 # A conference where a talk was given goes under "talks" only: it is not repeated under
 # "conferences". Either list can be left out for a year that has nothing to show.
 
+- year: 2026
+  talks:
+    - FARS
+    - Columbia ADP
+  conferences:
+    - Bocconi Accounting Symposium
+
 - year: 2025
   talks:
     - CFEA
@@ -27,7 +34,7 @@
     - Bocconi Accounting Symposium
     - FARS
   conferences:
-    - WashU Olin Accounting Research Conference
+    - Olin Accounting Research Conference
     - Cowtown Accounting Conference
     - Minnesota Empirical Conference
     - Lone Star Accounting Conference
@@ -46,18 +53,18 @@
 
 - year: 2022
   talks:
+    - University of Kentucky
+    - University of Washington
+    - INSEAD
+    - Bocconi University
+    - The Ohio State University
+    - Northwestern University
+    - Northeastern University
+    - University of Wisconsin-Madison
+    - Universidad Carlos III de Madrid
+    - The University of Texas at Dallas
     - FMA Annual Meeting
     - SMU-UTD Joint Accounting Workshop
-    - The University of Texas at Dallas
-    - Universidad Carlos III de Madrid
-    - University of Wisconsin-Madison
-    - Northeastern University
-    - Northwestern University
-    - The Ohio State University
-    - Bocconi University
-    - INSEAD
-    - University of Washington
-    - University of Kentucky
   conferences:
     - CAR Conference
 
@@ -65,8 +72,8 @@
   talks:
     - AAA Miami Rookie Conference
     - Columbia ADP
-    - AAA/Deloitte Foundation/J. Michael Cook Doctoral Consortium
-    - EAA Annual Congress
+    - AAA/Deloitte Foundation Doctoral Consortium
+    - EAA Annual Meeting
   conferences:
     - CAR Conference
 
@@ -89,7 +96,7 @@
   conferences:
     - BEACON
     - Questrom Junior Faculty Mini Conference
-    - EAA Annual Congress
+    - EAA Annual Meeting
 
 - year: 2017
   conferences:
