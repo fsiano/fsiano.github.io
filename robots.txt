@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://fsiano.github.io/sitemap.xml
+Sitemap: https://federicosiano.com/sitemap.xml
