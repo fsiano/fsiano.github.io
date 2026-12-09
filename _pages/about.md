@@ -25,7 +25,7 @@ I specialize in financial archival research, focusing on the <span class="accent
 
 My work leverages <span class="accent">textual analysis</span>, <span class="accent">big data</span>, and <span class="accent">artificial intelligence</span> techniques to provide novel insights about key economic questions.
 
-My research has been published in _The Accounting Review_, _Management Science_, _Journal of International Business Studies_, and _Accounting Horizons_. I serve on the Editorial Board of _Contemporary Accounting Research_ and review for journals including _Journal of Accounting Research_, _The Accounting Review_, and _The Review of Financial Studies_.
+My research is published in _The Accounting Review_, _Management Science_, _Journal of International Business Studies_, and _Accounting Horizons_. I serve on the Editorial Board of _Contemporary Accounting Research_ and review for _The Accounting Review_, _Journal of Accounting Research_, and _The Review of Financial Studies_, among others.
 
 In 2022, I received my PhD in Accounting from Boston University. I studied economics, finance, and accounting at the London School of Economics and Bocconi University. Before joining academia, I spent four years in the financial sector as an investment and consulting professional.
 
