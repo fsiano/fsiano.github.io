@@ -5,6 +5,10 @@
 % Published and accepted papers use the "article" entry type; working papers use "unpublished".
 % (Do not write the at-sign in these comment lines: BibTeX would read it as the start of an entry.)
 %
+% abbr is the text of the blue label next to each paper ("publication" or "working paper").
+% A paper that is accepted but has no volume yet gets pubstate = {forthcoming} in place of
+% volume, number, pages and year; it is shown as "Journal, forthcoming".
+%
 % Optional fields that add buttons to an entry:
 %   abstract = {...}   "Abs" button that expands the abstract
 %   doi      = {...}   "DOI" button
@@ -15,8 +19,17 @@
 %   supp     = {file.pdf}      "Supp" button (e.g. an online appendix)
 % selected = {true} also shows the paper on the home page.
 
+@article{holstead2026text,
+  abbr            = {publication},
+  title           = {From Text to Beta: Macroeconomic Disclosures and Firm-Level Systematic Risk},
+  author          = {Holstead, C. and Kalay, A. and Sadka, G. and Siano, F.},
+  journal         = {The Accounting Review},
+  pubstate        = {forthcoming},
+  selected        = {true}
+}
+
 @article{pinto2025beyond,
-  abbr            = {JIBS},
+  abbr            = {publication},
   title           = {Beyond Words: The Challenge of Measuring Financial Text Across Borders},
   author          = {Pinto, J. and Siano, F.},
   journal         = {Journal of International Business Studies},
@@ -28,7 +41,7 @@
 }
 
 @article{siano2025news,
-  abbr            = {MS},
+  abbr            = {publication},
   title           = {The News in Earnings Announcement Disclosures: Capturing Word Context Using LLM Methods},
   author          = {Siano, F.},
   journal         = {Management Science},
@@ -40,7 +53,7 @@
 }
 
 @article{lyle2023changes,
-  abbr            = {TAR},
+  abbr            = {publication},
   title           = {Changes in Risk Factor Disclosures and the Variance Risk Premium},
   author          = {Lyle, M. and Riedl, E. and Siano, F.},
   journal         = {The Accounting Review},
@@ -52,7 +65,7 @@
 }
 
 @article{siano2021transfer,
-  abbr            = {AH},
+  abbr            = {publication},
   title           = {Transfer Learning and Textual Analysis of Accounting Disclosures: Applying Big Data Methods to Small(er) Datasets},
   author          = {Siano, F. and Wysocki, P.D.},
   journal         = {Accounting Horizons},
@@ -64,19 +77,13 @@
 }
 
 @unpublished{lyle_readjusted,
-  abbr   = {WP},
-  title  = {Re-Adjusted Financial Statement Data: Challenges in Replicating Research},
+  abbr   = {working paper},
+  title  = {Re-Adjusted Financial Statement Data: Challenges and Implications for Empirical Research},
   author = {Lyle, M. and Siano, F. and Yohn, T.}
 }
 
-@unpublished{holstead_text_to_beta,
-  abbr   = {WP},
-  title  = {From Text to Beta: Macroeconomic Disclosures and Firm-level Systematic Risk},
-  author = {Holstead, C. and Kalay, A. and Sadka, G. and Siano, F.}
-}
-
 @unpublished{korganbenkova_esg,
-  abbr   = {WP},
+  abbr   = {working paper},
   title  = {The Predictive Ability of ESG Risk Disclosures},
   author = {Korganbenkova, A. and Riedl, E. and Siano, F. and Sun, Y.}
 }

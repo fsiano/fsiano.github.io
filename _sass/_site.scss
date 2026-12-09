@@ -23,3 +23,13 @@
 html[data-theme="dark"] .accent {
   color: var(--global-theme-color);
 }
+
+// -----------------------------------------------------------------------------
+// Research page
+// -----------------------------------------------------------------------------
+// The blue label of each paper ("publication", "working paper") is as wide as its text,
+// as on the previous site. The theme would stretch it across its whole column, which on
+// a phone becomes a bar as wide as the screen above every paper.
+.publications ol.bibliography li .abbr abbr.badge {
+  width: auto !important;
+}

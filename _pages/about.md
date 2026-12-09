@@ -26,6 +26,7 @@ I specialize in financial archival research, focusing on the decision-relevance 
 - Identifying <span class="accent">which information</span> is most useful to investors
 - Examining <span class="accent">in which economic contexts</span> and <span class="accent">for which decisions</span>
 - Determining <span class="accent">to what extent</span> accounting disclosures matter
+{: style="padding-left: 15px; margin-left: 15px;"}
 
 In 2022, I received my PhD in Accounting from Boston University. I also studied economics, finance, and accounting at the London School of Economics and Bocconi University.
 
