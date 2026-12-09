@@ -1,0 +1,96 @@
+# Talks and conferences, one block per year, most recent year first.
+#
+#   talks:        presentations and discussions given that year, at conferences and at
+#                 universities, in the order they should appear
+#   conferences:  other conferences attended that year without presenting
+#
+# A conference where a talk was given goes under "talks" only: it is not repeated under
+# "conferences". Either list can be left out for a year that has nothing to show.
+
+- year: 2025
+  talks:
+    - CFEA
+    - LBS Accounting Symposium
+    - EAA Annual Meeting
+    - FARS
+  conferences:
+    - Cowtown Accounting Conference
+    - CAR Conference
+    - Bocconi Accounting Symposium
+    - Minnesota Empirical Conference
+
+- year: 2024
+  talks:
+    - Columbia ADP
+    - Boston University PhD Conference
+    - AAA Annual Meeting
+    - Bocconi Accounting Symposium
+    - FARS
+  conferences:
+    - WashU Olin Accounting Research Conference
+    - Cowtown Accounting Conference
+    - Minnesota Empirical Conference
+    - Lone Star Accounting Conference
+
+- year: 2023
+  talks:
+    - Emory University
+    - Bocconi University
+    - FARS
+    - SARAC
+    - HARC
+    - SMU-UTD Joint Accounting Workshop
+  conferences:
+    - CAR Conference
+    - Annual Labor and Accounting Group Conference
+
+- year: 2022
+  talks:
+    - FMA Annual Meeting
+    - SMU-UTD Joint Accounting Workshop
+    - The University of Texas at Dallas
+    - Universidad Carlos III de Madrid
+    - University of Wisconsin-Madison
+    - Northeastern University
+    - Northwestern University
+    - The Ohio State University
+    - Bocconi University
+    - INSEAD
+    - University of Washington
+    - University of Kentucky
+  conferences:
+    - CAR Conference
+
+- year: 2021
+  talks:
+    - AAA Miami Rookie Conference
+    - Columbia ADP
+    - AAA/Deloitte Foundation/J. Michael Cook Doctoral Consortium
+    - EAA Annual Congress
+  conferences:
+    - CAR Conference
+
+- year: 2020
+  conferences:
+    - FARS
+
+- year: 2019
+  talks:
+    - Accounting Horizons Conference on Data Analytics in Accounting
+    - CFEA
+    - INFORMS Annual Meeting
+    - AAA Northeast Region Impact the Future Conference
+    - XV International Accounting Research Symposium
+  conferences:
+    - BEACON
+    - Questrom Junior Faculty Mini Conference
+
+- year: 2018
+  conferences:
+    - BEACON
+    - Questrom Junior Faculty Mini Conference
+    - EAA Annual Congress
+
+- year: 2017
+  conferences:
+    - Lisbon Accounting Conference

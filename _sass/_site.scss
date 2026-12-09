@@ -35,3 +35,23 @@ html[data-theme="dark"] .accent {
 .publications ol.bibliography li .abbr abbr.badge {
   max-width: max-content;
 }
+
+// -----------------------------------------------------------------------------
+// Talks page
+// -----------------------------------------------------------------------------
+// Year-by-year lists: the year in a narrow first column, that year's entries next to it.
+dl.by-year {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  column-gap: 1.25rem;
+  row-gap: 0.6rem;
+  margin: 0.75rem 0 2.25rem;
+
+  dt {
+    font-weight: 500;
+  }
+
+  dd {
+    margin: 0;
+  }
+}
