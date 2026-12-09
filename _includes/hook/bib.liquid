@@ -1,0 +1,13 @@
+{%- comment -%}
+  Appends "volume (number): pages" to the venue line of a publication entry, e.g.
+  "Journal of International Business Studies, 56 (7): 921–936, 2025".
+  This file is the extension point the theme's publication layout includes for every entry
+  (see "Buttons (through custom bibtex keywords)" in the al-folio CUSTOMIZE guide).
+{%- endcomment -%}
+{%- if entry.volume -%}
+  {%- capture entrytype -%}
+    {{- entrytype }}, {{ entry.volume }}
+    {%- if entry.number %} ({{ entry.number }}){% endif -%}
+    {%- if entry.pages %}: {{ entry.pages }}{% endif -%}
+  {%- endcapture -%}
+{%- endif -%}

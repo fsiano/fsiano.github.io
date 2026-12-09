@@ -1,0 +1,8 @@
+# Social and contact links shown at the bottom of the home page, in the order listed here.
+# Supported keys: https://github.com/george-gca/jekyll-socials
+email: federico.siano@utdallas.edu
+scholar_userid: 87hZNakAAAAJ # Google Scholar ID
+ssrn: # custom entry: any name not already defined by jekyll-socials
+  logo: ai ai-ssrn # Academicons SSRN icon
+  title: SSRN
+  url: https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=2766575
