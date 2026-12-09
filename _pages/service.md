@@ -6,6 +6,10 @@ nav: true
 nav_order: 5
 ---
 
+#### Editorial Board
+
+- _Contemporary Accounting Research (CAR)_, 2026–present
+
 #### Ad Hoc Reviewer
 
 **Journals**
@@ -15,9 +19,13 @@ nav_order: 5
 - _European Accounting Review (EAR)_
 - _Journal of Accounting and Public Policy (JAPP)_
 - _Journal of Accounting Research (JAR)_
+- _Journal of Banking and Finance (JBF)_
+- _Journal of Business Ethics (JBE)_
 - _Journal of Business Finance and Accounting (JBFA)_
 - _Management Science (MS)_
-- _Peer J Computer Science (PJCS)_
+- _Review of Accounting Studies (RAST)_
+- _Review of Financial Studies (RFS)_
+- _Review of Quantitative Finance and Accounting (RQFA)_
 - _The Accounting Review (TAR)_
 
 **Conferences**
