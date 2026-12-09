@@ -16,7 +16,8 @@ site and publishes the result to the `gh-pages` branch. GitHub Pages serves that
 | Home page (bio, photo)               | `_pages/about.md`                      |
 | Research page                        | `_pages/research.md`                   |
 | Papers shown on the research page    | `_bibliography/papers.bib`             |
-| Talks, conferences, teaching, service | `_pages/talks.md`, `_pages/conferences.md`, `_pages/teaching.md`, `_pages/service.md` |
+| Talks and conferences, year by year  | `_data/talks.yml` (laid out by `_pages/talks.md`) |
+| Teaching, service                    | `_pages/teaching.md`, `_pages/service.md` |
 | Email, Google Scholar and SSRN links | `_data/socials.yml`                    |
 | Profile photo and site icon          | `assets/img/prof_pic.jpg`, `assets/img/favicon.png` |
 | Colours and other site-specific styles | `_sass/_site.scss`                   |

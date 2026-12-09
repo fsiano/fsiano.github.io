@@ -37,6 +37,18 @@ html[data-theme="dark"] .accent {
 }
 
 // -----------------------------------------------------------------------------
+// Sub-headings
+// -----------------------------------------------------------------------------
+// Fifth-level headings ("##### Name" in a page) are a step smaller than the section
+// headings ("####", 1.5rem). Used for the institution names on the teaching page.
+.post article h5 {
+  font-size: 1.2rem;
+  font-weight: 400;
+  line-height: 1.3;
+  margin: 1.75rem 0 0.5rem;
+}
+
+// -----------------------------------------------------------------------------
 // Talks page
 // -----------------------------------------------------------------------------
 // Year-by-year lists: the year in a narrow first column, that year's entries next to it.
