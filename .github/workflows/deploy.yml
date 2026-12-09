@@ -62,8 +62,11 @@ permissions:
 
 jobs:
   deploy:
+    # Pinned to Ubuntu 24.04 instead of "ubuntu-latest": the Ruby version set below (3.3.5)
+    # is not built for the newer ubuntu-26.04 image that "ubuntu-latest" has started to
+    # point to, and the first build of this site failed there for that reason.
     # available images: https://github.com/actions/runner-images#available-images
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v7
