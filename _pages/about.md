@@ -21,7 +21,7 @@ latest_posts:
 
 Welcome to my web page! I am an Assistant Professor of Accounting at<br>**<span class="accent">The University of Texas at Dallas</span>**.
 
-I specialize in financial archival research, focusing on the <span class="accent">decision-relevance of corporate disclosures in capital markets</span>, with a special emphasis on firm risk.
+I specialize in financial archival research, focusing on the <span class="accent">decision-relevance of corporate disclosures in capital markets</span>, with a special emphasis on asset pricing.
 
 My work leverages <span class="accent">textual analysis</span>, <span class="accent">big data</span>, and <span class="accent">artificial intelligence</span> techniques to provide novel insights about key economic questions.
 
