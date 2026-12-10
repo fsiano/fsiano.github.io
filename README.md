@@ -8,6 +8,10 @@ Source of Federico Siano's personal academic website, built with [Jekyll](https:
 Every push to the `main` branch runs the **Deploy site** workflow (`.github/workflows/deploy.yml`), which builds the
 site and publishes the result to the `gh-pages` branch. GitHub Pages serves that branch. Do not edit `gh-pages` by hand.
 
+Before publishing, the workflow runs `.github/scripts/prune_site.py`, which deletes from the built site the theme files
+that no page uses (the scripts of features that are switched off, and the blog feed while there are no posts). If a page
+ever misses a file after a theme update, the notes at the top of that script explain how to keep it.
+
 ## Where things live
 
 | What                                 | File                                   |

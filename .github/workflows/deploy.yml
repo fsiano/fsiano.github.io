@@ -81,14 +81,10 @@ jobs:
         uses: actions/setup-python@v7
         with:
           python-version: "3.13"
-          cache: "pip" # caching pip dependencies
       - name: Setup Node 🧰
         uses: actions/setup-node@v7
         with:
           node-version: "20"
-          cache: "npm"
-      - name: Install JS deps 📦
-        run: npm ci
       - name: Update _config.yml ⚙️
         uses: fjogeleit/yaml-update-action@dffe9a5223d84653c13374032382f6bb5de8e5ef # v0.17.0
         with:
@@ -106,6 +102,12 @@ jobs:
         run: |
           npm install -g purgecss
           purgecss -c purgecss.config.js
+      - name: Remove files no page uses 🧽
+        # The theme copies the files of every feature it offers into the built site, used or
+        # not, and writes a blog feed even without posts. This drops what no page uses.
+        # Best-effort: if it fails the site is still published, just with those files in it.
+        continue-on-error: true
+        run: python3 .github/scripts/prune_site.py _site
       - name: Deploy 🚀
         if: github.event_name != 'pull_request'
         uses: JamesIves/github-pages-deploy-action@v4
