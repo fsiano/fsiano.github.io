@@ -46,7 +46,8 @@ nav_order: 4
 - Hangu Chen, PhD Student, Committee Member (UT-Dallas, 2025)
 - Hangu Chen, PhD Student (UT-Dallas, 2023)
 
-#### Conference Organization
+#### Conference Contribution
 
-- Cowtown Accounting Conference (2025)
-- SMU-UTD Joint Accounting Workshop (2023)
+- AAA Annual Meeting, Track Chair for Textual Analysis and Disclosure Properties (2026)
+- Cowtown Accounting Conference, Committee Member (2025)
+- SMU-UTD Joint Accounting Workshop, Organizer (2023)
