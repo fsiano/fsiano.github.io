@@ -1,6 +1,6 @@
 ---
 layout: page
-permalink: /vita/
+permalink: /service/
 title: service
 nav: true
 nav_order: 4
