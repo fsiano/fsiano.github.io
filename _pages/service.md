@@ -50,4 +50,4 @@ nav_order: 4
 
 - AAA Annual Meeting, Track Chair for Textual Analysis and Disclosure Properties (2026)
 - Cowtown Accounting Conference, Committee Member (2025)
-- SMU-UTD Joint Accounting Workshop, Organizer (2023)
+- UTD-SMU Conference, Organizer (2023)
