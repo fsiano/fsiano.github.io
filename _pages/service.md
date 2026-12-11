@@ -43,6 +43,7 @@ nav_order: 4
 
 #### Student Advising
 
+- Accounting PhD Program Committee, Member (UT-Dallas, 2026)
 - Hangu Chen, PhD Student, Committee Member (UT-Dallas, 2025)
 - Hangu Chen, PhD Student (UT-Dallas, 2023)
 
